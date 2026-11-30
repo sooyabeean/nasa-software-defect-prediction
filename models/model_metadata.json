@@ -1,0 +1,29 @@
+{
+    "feature_columns": [
+        "loc",
+        "v(g)",
+        "ev(g)",
+        "iv(g)",
+        "n",
+        "v",
+        "l",
+        "d",
+        "i",
+        "e",
+        "b",
+        "t",
+        "lOCode",
+        "lOComment",
+        "lOBlank",
+        "locCodeAndComment",
+        "uniq_Op",
+        "uniq_Opnd",
+        "total_Op",
+        "total_Opnd",
+        "branchCount",
+        "comment_ratio",
+        "complexity_density",
+        "effort_per_line"
+    ],
+    "optimal_threshold": 0.35
+}
